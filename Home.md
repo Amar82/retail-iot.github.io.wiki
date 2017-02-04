@@ -7,3 +7,4 @@ Retail is a fast moving industry and consumers have a negative sentiment about p
 
 The manual effort needed to solve this problem will be too laborious, prone to human error and lacks transparency &amp; visibility to the product/brand owner level. The solution we are proposing will use IOT based technology to solves these problems
 
+![](https://github.com/Amar82/retail-iot.github.io/blob/master/Screen%20Shot%202017-02-04%20at%207.39.14%20PM.png)
